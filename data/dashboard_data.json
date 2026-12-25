@@ -1,0 +1,539 @@
+{
+  "_meta": {
+    "source": "lesson11-patterns 演示仓（教学虚构数据）",
+    "pipeline": "06_dashboard_data.py 静态汇总",
+    "note": "暗桩字段 is_default / is_fraud 未参与任何聚合（第10课纪律）",
+    "generated": "2026-11-26"
+  },
+  "kpi": {
+    "customers": 200,
+    "tx_total": 1060,
+    "tx_amount_sum": 1925901.96,
+    "tx_amount_avg": 1816.89,
+    "date_start": "2026-01-01",
+    "date_end": "2026-06-28",
+    "balance_sum": 49969297.97,
+    "product_avg": 4.46
+  },
+  "monthly_trend": [
+    {
+      "month": "2026-01",
+      "count": 181,
+      "amount": 295555.13
+    },
+    {
+      "month": "2026-02",
+      "count": 165,
+      "amount": 287634.16
+    },
+    {
+      "month": "2026-03",
+      "count": 188,
+      "amount": 455077.89
+    },
+    {
+      "month": "2026-04",
+      "count": 172,
+      "amount": 267123.43
+    },
+    {
+      "month": "2026-05",
+      "count": 178,
+      "amount": 330057.39
+    },
+    {
+      "month": "2026-06",
+      "count": 176,
+      "amount": 290453.96
+    }
+  ],
+  "city_dist": [
+    {
+      "city": "大理",
+      "customers": 39,
+      "balance_avg": 239870.0,
+      "tx_count": 199,
+      "tx_amount": 359753.91
+    },
+    {
+      "city": "昭通",
+      "customers": 32,
+      "balance_avg": 276855.0,
+      "tx_count": 189,
+      "tx_amount": 393805.53
+    },
+    {
+      "city": "玉溪",
+      "customers": 32,
+      "balance_avg": 272736.0,
+      "tx_count": 173,
+      "tx_amount": 306333.15
+    },
+    {
+      "city": "曲靖",
+      "customers": 32,
+      "balance_avg": 257862.0,
+      "tx_count": 166,
+      "tx_amount": 308280.72
+    },
+    {
+      "city": "昆明",
+      "customers": 29,
+      "balance_avg": 200350.0,
+      "tx_count": 159,
+      "tx_amount": 251038.23
+    },
+    {
+      "city": "红河",
+      "customers": 31,
+      "balance_avg": 265494.0,
+      "tx_count": 147,
+      "tx_amount": 267310.82
+    }
+  ],
+  "merchant_dist": [
+    {
+      "type": "超市",
+      "count": 301,
+      "amount": 444727.24
+    },
+    {
+      "type": "餐饮",
+      "count": 229,
+      "amount": 331110.04
+    },
+    {
+      "type": "缴费",
+      "count": 168,
+      "amount": 222974.11
+    },
+    {
+      "type": "购物",
+      "count": 144,
+      "amount": 359491.79
+    },
+    {
+      "type": "娱乐",
+      "count": 119,
+      "amount": 163354.08
+    },
+    {
+      "type": "转账",
+      "count": 99,
+      "amount": 404244.7
+    }
+  ],
+  "channel_dist": [
+    {
+      "channel": "APP",
+      "count": 313,
+      "amount": 577455.04
+    },
+    {
+      "channel": "柜台",
+      "count": 264,
+      "amount": 389690.88
+    },
+    {
+      "channel": "网银",
+      "count": 253,
+      "amount": 619858.08
+    },
+    {
+      "channel": "ATM",
+      "count": 230,
+      "amount": 338897.96
+    }
+  ],
+  "hour_dist": [
+    {
+      "hour": 1,
+      "count": 3,
+      "amount": 81106.28
+    },
+    {
+      "hour": 2,
+      "count": 4,
+      "amount": 110711.79
+    },
+    {
+      "hour": 3,
+      "count": 5,
+      "amount": 154639.59
+    },
+    {
+      "hour": 4,
+      "count": 3,
+      "amount": 79902.27
+    },
+    {
+      "hour": 9,
+      "count": 89,
+      "amount": 133464.19
+    },
+    {
+      "hour": 10,
+      "count": 61,
+      "amount": 88815.06
+    },
+    {
+      "hour": 11,
+      "count": 74,
+      "amount": 114135.63
+    },
+    {
+      "hour": 12,
+      "count": 70,
+      "amount": 93281.28
+    },
+    {
+      "hour": 13,
+      "count": 82,
+      "amount": 124275.32
+    },
+    {
+      "hour": 14,
+      "count": 81,
+      "amount": 118644.67
+    },
+    {
+      "hour": 15,
+      "count": 78,
+      "amount": 107821.15
+    },
+    {
+      "hour": 16,
+      "count": 76,
+      "amount": 117504.8
+    },
+    {
+      "hour": 17,
+      "count": 85,
+      "amount": 128994.37
+    },
+    {
+      "hour": 18,
+      "count": 67,
+      "amount": 90400.88
+    },
+    {
+      "hour": 19,
+      "count": 71,
+      "amount": 98167.41
+    },
+    {
+      "hour": 20,
+      "count": 103,
+      "amount": 134350.12
+    },
+    {
+      "hour": 21,
+      "count": 108,
+      "amount": 149687.15
+    }
+  ],
+  "age_dist": [
+    {
+      "band": "≤25",
+      "count": 31
+    },
+    {
+      "band": "26-35",
+      "count": 39
+    },
+    {
+      "band": "36-45",
+      "count": 26
+    },
+    {
+      "band": "46-55",
+      "count": 37
+    },
+    {
+      "band": "56+",
+      "count": 59
+    }
+  ],
+  "balance_dist": [
+    {
+      "band": "<5万",
+      "count": 26
+    },
+    {
+      "band": "5-10万",
+      "count": 15
+    },
+    {
+      "band": "10-15万",
+      "count": 13
+    },
+    {
+      "band": "15-20万",
+      "count": 29
+    },
+    {
+      "band": "20万+",
+      "count": 117
+    }
+  ],
+  "product_dist": [
+    {
+      "products": 1,
+      "count": 24
+    },
+    {
+      "products": 2,
+      "count": 20
+    },
+    {
+      "products": 3,
+      "count": 36
+    },
+    {
+      "products": 4,
+      "count": 24
+    },
+    {
+      "products": 5,
+      "count": 20
+    },
+    {
+      "products": 6,
+      "count": 30
+    },
+    {
+      "products": 7,
+      "count": 25
+    },
+    {
+      "products": 8,
+      "count": 21
+    }
+  ],
+  "risk_profile": {
+    "overdue_customers": 68,
+    "overdue_ratio": 0.34,
+    "risk_level_dist": {
+      "中": 38,
+      "低": 132,
+      "高": 30
+    },
+    "overdue_by_risk": {
+      "中": 38,
+      "高": 30
+    },
+    "loan_customers": 105
+  },
+  "cooccur_matrix": {
+    "娱乐": {
+      "娱乐": 83,
+      "缴费": 39,
+      "购物": 54,
+      "超市": 61,
+      "转账": 29,
+      "餐饮": 58
+    },
+    "缴费": {
+      "娱乐": 39,
+      "缴费": 103,
+      "购物": 58,
+      "超市": 77,
+      "转账": 38,
+      "餐饮": 71
+    },
+    "购物": {
+      "娱乐": 54,
+      "缴费": 58,
+      "购物": 104,
+      "超市": 76,
+      "转账": 46,
+      "餐饮": 68
+    },
+    "超市": {
+      "娱乐": 61,
+      "缴费": 77,
+      "购物": 76,
+      "超市": 153,
+      "转账": 63,
+      "餐饮": 108
+    },
+    "转账": {
+      "娱乐": 29,
+      "缴费": 38,
+      "购物": 46,
+      "超市": 63,
+      "转账": 79,
+      "餐饮": 51
+    },
+    "餐饮": {
+      "娱乐": 58,
+      "缴费": 71,
+      "购物": 68,
+      "超市": 108,
+      "转账": 51,
+      "餐饮": 140
+    }
+  },
+  "strong_rules_top": [
+    {
+      "rule": "{娱乐,转账}→{购物}",
+      "support": 0.1005,
+      "confidence": 0.6897,
+      "lift": 1.3196
+    },
+    {
+      "rule": "{娱乐,缴费}→{购物}",
+      "support": 0.1307,
+      "confidence": 0.6667,
+      "lift": 1.2756
+    },
+    {
+      "rule": "{购物,餐饮}→{娱乐}",
+      "support": 0.1809,
+      "confidence": 0.5294,
+      "lift": 1.2693
+    },
+    {
+      "rule": "{娱乐}→{购物}",
+      "support": 0.2714,
+      "confidence": 0.6506,
+      "lift": 1.2449
+    },
+    {
+      "rule": "{购物}→{娱乐}",
+      "support": 0.2714,
+      "confidence": 0.5192,
+      "lift": 1.2449
+    },
+    {
+      "rule": "{购物,超市}→{娱乐}",
+      "support": 0.191,
+      "confidence": 0.5,
+      "lift": 1.1988
+    },
+    {
+      "rule": "{娱乐,超市}→{购物}",
+      "support": 0.191,
+      "confidence": 0.623,
+      "lift": 1.192
+    },
+    {
+      "rule": "{娱乐,餐饮}→{购物}",
+      "support": 0.1809,
+      "confidence": 0.6207,
+      "lift": 1.1877
+    },
+    {
+      "rule": "{娱乐,转账}→{超市}",
+      "support": 0.1256,
+      "confidence": 0.8621,
+      "lift": 1.1213
+    },
+    {
+      "rule": "{转账}→{购物}",
+      "support": 0.2312,
+      "confidence": 0.5823,
+      "lift": 1.1142
+    }
+  ],
+  "large_tx_top10": [
+    {
+      "txn_id": "T0382",
+      "customer_id": "C0020",
+      "date": "2026-02-21",
+      "hour": 2,
+      "amount": 43690.22,
+      "channel": "网银",
+      "merchant_type": "转账"
+    },
+    {
+      "txn_id": "T0804",
+      "customer_id": "C0098",
+      "date": "2026-03-14",
+      "hour": 3,
+      "amount": 42191.41,
+      "channel": "网银",
+      "merchant_type": "转账"
+    },
+    {
+      "txn_id": "T0473",
+      "customer_id": "C0094",
+      "date": "2026-03-22",
+      "hour": 1,
+      "amount": 38813.13,
+      "channel": "APP",
+      "merchant_type": "购物"
+    },
+    {
+      "txn_id": "T0007",
+      "customer_id": "C0085",
+      "date": "2026-03-12",
+      "hour": 3,
+      "amount": 37924.27,
+      "channel": "网银",
+      "merchant_type": "转账"
+    },
+    {
+      "txn_id": "T0747",
+      "customer_id": "C0048",
+      "date": "2026-05-05",
+      "hour": 3,
+      "amount": 35442.3,
+      "channel": "网银",
+      "merchant_type": "购物"
+    },
+    {
+      "txn_id": "T0272",
+      "customer_id": "C0096",
+      "date": "2026-05-08",
+      "hour": 4,
+      "amount": 32081.66,
+      "channel": "APP",
+      "merchant_type": "购物"
+    },
+    {
+      "txn_id": "T0958",
+      "customer_id": "C0057",
+      "date": "2026-06-14",
+      "hour": 2,
+      "amount": 29145.72,
+      "channel": "APP",
+      "merchant_type": "购物"
+    },
+    {
+      "txn_id": "T0726",
+      "customer_id": "C0142",
+      "date": "2026-01-04",
+      "hour": 4,
+      "amount": 27107.61,
+      "channel": "网银",
+      "merchant_type": "转账"
+    },
+    {
+      "txn_id": "T0420",
+      "customer_id": "C0093",
+      "date": "2026-02-11",
+      "hour": 1,
+      "amount": 24521.68,
+      "channel": "网银",
+      "merchant_type": "转账"
+    },
+    {
+      "txn_id": "T0042",
+      "customer_id": "C0083",
+      "date": "2026-03-24",
+      "hour": 3,
+      "amount": 22528.52,
+      "channel": "网银",
+      "merchant_type": "购物"
+    }
+  ],
+  "evening_profile": {
+    "evening_tx": 282,
+    "evening_ratio": 0.266,
+    "evening_amount": 382204.68,
+    "evening_amount_ratio": 0.1985,
+    "evening_avg": 1355.34,
+    "all_avg": 1816.89
+  }
+}

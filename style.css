@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0b1423;
+  color: #e9f1fb;
+  font: 15px/1.55 'Microsoft YaHei',system-ui,sans-serif;
+}
+main {
+  max-width: 1500px;
+  margin: auto;
+  padding: 28px;
+}
+header {
+  padding: 20px 0 24px;
+  border-bottom: 1px solid #31415a;
+}
+h1 {
+  font-size: clamp(25px,4vw,43px);
+  margin: 0;
+}
+h2 {
+  margin: 0 0 14px;
+  font-size: 19px;
+}
+h3 {
+  font-size: 14px;
+}
+p {
+  color: #adbed1;
+}
+a {
+  color: #61e3cb;
+}
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.grid,.kpis,.answers {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0;
+}
+.grid,.answers {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+.kpis {
+  grid-template-columns: repeat(5,minmax(0,1fr));
+}
+section,.tile {
+  background: #132238;
+  border: 1px solid #293e58;
+  border-radius: 13px;
+  padding: 17px;
+  min-width: 0;
+}
+.tile strong {
+  display: block;
+  font-size: clamp(17px,2vw,28px);
+  color: #61e3cb;
+  font-variant-numeric: tabular-nums;
+}
+.tile span,.tile small {
+  color: #b4c4d7;
+}
+.bar,.month {
+  display: grid;
+  grid-template-columns: 76px 1fr 48px;
+  align-items: center;
+  gap: 8px;
+  margin: 9px 0;
+}
+.bar>div {
+  background: #223650;
+  border-radius: 5px;
+}
+.month {
+  grid-template-columns: 76px 1fr;
+}
+.bar i,.month i {
+  display: block;
+  background: #54d5bf;
+  color: #071c21;
+  border-radius: 4px;
+  height: 12px;
+}
+.month i {
+  height: auto;
+  font-style: normal;
+  padding-left: 7px;
+  white-space: nowrap;
+  margin: 3px 0;
+}
+.month i+i {
+  background: #e9b871;
+}
+.scroll {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+td,th {
+  text-align: left;
+  padding: 7px;
+  border-bottom: 1px solid #2d425e;
+  white-space: nowrap;
+}
+th {
+  color: #bed1e6;
+}
+td:last-child,.metric {
+  color: #73e8d1;
+}
+.heat td {
+  color: #fff;
+  text-align: center;
+}
+.answers section p {
+  margin-bottom: 0;
+}
+.grid section:last-child {
+  grid-column: 1/-1;
+}
+footer {
+  border-top: 1px solid #31415a;
+  padding: 16px 0;
+  color: #adbed1;
+}
+@media (max-width: 760px) {
+  main {
+    padding: 14px;
+  }
+  .grid,.answers {
+    grid-template-columns: 1fr;
+  }
+  .kpis {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}

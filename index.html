@@ -1,3 +1,312 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>零售银行经营与风控大屏</title><style>
-*{box-sizing:border-box}body{margin:0;background:#0b1423;color:#e9f1fb;font:15px/1.55 'Microsoft YaHei',system-ui,sans-serif}main{max-width:1500px;margin:auto;padding:28px}header{padding:20px 0 24px;border-bottom:1px solid #31415a}h1{font-size:clamp(25px,4vw,43px);margin:0}h2{margin:0 0 14px;font-size:19px}h3{font-size:14px}p{color:#adbed1}a{color:#61e3cb}nav{display:flex;gap:20px;flex-wrap:wrap;margin-top:12px}.grid,.kpis,.answers{display:grid;gap:14px;margin:18px 0}.grid,.answers{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis{grid-template-columns:repeat(5,minmax(0,1fr))}section,.tile{background:#132238;border:1px solid #293e58;border-radius:13px;padding:17px;min-width:0}.tile strong{display:block;font-size:clamp(17px,2vw,28px);color:#61e3cb;font-variant-numeric:tabular-nums}.tile span,.tile small{color:#b4c4d7}.bar,.month{display:grid;grid-template-columns:76px 1fr 48px;align-items:center;gap:8px;margin:9px 0}.bar>div{background:#223650;border-radius:5px}.month{grid-template-columns:76px 1fr}.bar i,.month i{display:block;background:#54d5bf;color:#071c21;border-radius:4px;height:12px}.month i{height:auto;font-style:normal;padding-left:7px;white-space:nowrap;margin:3px 0}.month i+i{background:#e9b871}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{text-align:left;padding:7px;border-bottom:1px solid #2d425e;white-space:nowrap}th{color:#bed1e6}td:last-child,.metric{color:#73e8d1}.heat td{color:#fff;text-align:center}.answers section p{margin-bottom:0}.grid section:last-child{grid-column:1/-1}footer{border-top:1px solid #31415a;padding:16px 0;color:#adbed1}@media(max-width:760px){main{padding:14px}.grid,.answers{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style><body><main><header><h1>零售银行经营与风控大屏</h1><p>教学模拟数据 · 2026H1</p><nav><a href="#overview">经营总览</a><a href="#business">业务五题</a><a href="#detail">分析图表</a></nav></header><div class="kpis" id="overview"><div class="tile"><span>客户总数</span><strong>200</strong><small>位</small></div><div class="tile"><span>交易总笔数</span><strong>1,060</strong><small>笔</small></div><div class="tile"><span>交易总额</span><strong>1,925,902</strong><small>元</small></div><div class="tile"><span>笔均金额</span><strong>1,816.89</strong><small>元</small></div><div class="tile"><span>余额池</span><strong>49,969,298</strong><small>元</small></div></div><h2 id="business">业务五题</h2><div class="answers"><section><h2>Q1 营销 · 三类交易共现客群</h2><p>可优先从人数最多的城市试点三类联名卡。按客户去重，共 20 人，分布为 昭通 6、大理 6、昆明 3、曲靖 2、红河 1、玉溪 1、未记录 1 人（仅列有目标客户的城市）。</p></section><section><h2>Q2 信贷 · 高风险组信贷与逾期</h2><p>本样本高风险组的逾期高度集中，但风险分级与逾期记录是两个字段。22/30 人持有信贷（73.33%），30/30 人有逾期，持有信贷者中 22/22 人有逾期。</p></section><section><h2>Q3 反欺诈 · 夜间、白天与大额交易</h2><p>合并晚间与凌晨后，夜间 297 笔、笔均 2,722.44 元，白天 763 笔、笔均 1,464.40 元。金额前十的时段分布为 凌晨 00–06 10 笔，渠道分布为 网银 7、APP 3 笔，可据此确定观察范围。</p></section><section><h2>Q4 渠道 · APP 使用画像</h2><p>APP 有 313 笔（全渠道的 29.53%），时段分布为 白天 07–18 190、晚间 19–23 117、凌晨 00–06 6 笔，最忙小时为 20 52、21 46、16 27（小时起点及笔数）。按笔数前三的商户类别为 超市 74、购物 68、娱乐 54 笔。</p></section><section><h2>Q5 客群 · 20 万及以上余额客户</h2><p>余额至少 20 万元的 117 人中，59 人持有信贷（50.43%）。信贷组人均 352,830.21 元，非信贷组人均 358,115.50 元，相差 5,285.29 元，可结合信贷状态细分服务，客户价值还需结合收益和成本。</p></section></div><h2 id="detail">分析图表</h2><div class="grid"><section><h2>月度交易趋势</h2><p class="legend">青色 交易笔数 · 金色 金额（万元）</p><div class="month"><span>2026-01</span><div><i style="width:96.3%"> 181 笔</i><i style="width:64.9%"> 29.56 万</i></div></div><div class="month"><span>2026-02</span><div><i style="width:87.8%"> 165 笔</i><i style="width:63.2%"> 28.76 万</i></div></div><div class="month"><span>2026-03</span><div><i style="width:100.0%"> 188 笔</i><i style="width:100.0%"> 45.51 万</i></div></div><div class="month"><span>2026-04</span><div><i style="width:91.5%"> 172 笔</i><i style="width:58.7%"> 26.71 万</i></div></div><div class="month"><span>2026-05</span><div><i style="width:94.7%"> 178 笔</i><i style="width:72.5%"> 33.01 万</i></div></div><div class="month"><span>2026-06</span><div><i style="width:93.6%"> 176 笔</i><i style="width:63.8%"> 29.05 万</i></div></div></section><section><h2>六城分布</h2><div class='scroll'><table><thead><tr><th>城市</th><th>客户</th><th>交易笔数</th><th>人均余额（元）</th></tr></thead><tbody><tr><td>大理</td><td>39</td><td>199</td><td>239,870.00</td></tr><tr><td>昭通</td><td>32</td><td>189</td><td>276,855.00</td></tr><tr><td>玉溪</td><td>32</td><td>173</td><td>272,736.00</td></tr><tr><td>曲靖</td><td>32</td><td>166</td><td>257,862.00</td></tr><tr><td>昆明</td><td>29</td><td>159</td><td>200,350.00</td></tr><tr><td>红河</td><td>31</td><td>147</td><td>265,494.00</td></tr></tbody></table></div><p>另有 5 位客户未记录城市。</p></section><section><h2>商户类别</h2><div class='scroll'><table><thead><tr><th>类别</th><th>笔数</th><th>金额（元）</th></tr></thead><tbody><tr><td>超市</td><td>301</td><td>444,727.24</td></tr><tr><td>餐饮</td><td>229</td><td>331,110.04</td></tr><tr><td>缴费</td><td>168</td><td>222,974.11</td></tr><tr><td>购物</td><td>144</td><td>359,491.79</td></tr><tr><td>娱乐</td><td>119</td><td>163,354.08</td></tr><tr><td>转账</td><td>99</td><td>404,244.70</td></tr></tbody></table></div></section><section><h2>渠道分布</h2><div class="bar"><span>APP</span><div><i style="width:100.0%"></i></div><strong>313</strong></div><div class="bar"><span>柜台</span><div><i style="width:84.3%"></i></div><strong>264</strong></div><div class="bar"><span>网银</span><div><i style="width:80.8%"></i></div><strong>253</strong></div><div class="bar"><span>ATM</span><div><i style="width:73.5%"></i></div><strong>230</strong></div></section><section><h2>客群画像</h2><h3>年龄分布</h3><div class="bar"><span>≤25</span><div><i style="width:52.5%"></i></div><strong>31</strong></div><div class="bar"><span>26-35</span><div><i style="width:66.1%"></i></div><strong>39</strong></div><div class="bar"><span>36-45</span><div><i style="width:44.1%"></i></div><strong>26</strong></div><div class="bar"><span>46-55</span><div><i style="width:62.7%"></i></div><strong>37</strong></div><div class="bar"><span>56+</span><div><i style="width:100.0%"></i></div><strong>59</strong></div><p>8 位客户缺少可用于分档的年龄数据。</p><h3>余额分布</h3><div class="bar"><span>&lt;5万</span><div><i style="width:22.2%"></i></div><strong>26</strong></div><div class="bar"><span>5-10万</span><div><i style="width:12.8%"></i></div><strong>15</strong></div><div class="bar"><span>10-15万</span><div><i style="width:11.1%"></i></div><strong>13</strong></div><div class="bar"><span>15-20万</span><div><i style="width:24.8%"></i></div><strong>29</strong></div><div class="bar"><span>20万+</span><div><i style="width:100.0%"></i></div><strong>117</strong></div></section><section><h2>风险画像</h2><p class="metric">68 位逾期客户 · 34.00%</p><div class="bar"><span>中</span><div><i style="width:28.8%"></i></div><strong>38</strong></div><div class="bar"><span>低</span><div><i style="width:100.0%"></i></div><strong>132</strong></div><div class="bar"><span>高</span><div><i style="width:22.7%"></i></div><strong>30</strong></div></section><section><h2>商户共现矩阵</h2><div class="scroll"><table class="heat"><thead><tr><th>商户</th><th>娱乐</th><th>缴费</th><th>购物</th><th>超市</th><th>转账</th><th>餐饮</th></tr></thead><tbody><tr><th>娱乐</th><td style='background:rgba(34,211,187,0.44)'>83</td><td style='background:rgba(34,211,187,0.21)'>39</td><td style='background:rgba(34,211,187,0.28)'>54</td><td style='background:rgba(34,211,187,0.32)'>61</td><td style='background:rgba(34,211,187,0.15)'>29</td><td style='background:rgba(34,211,187,0.31)'>58</td></tr><tr><th>缴费</th><td style='background:rgba(34,211,187,0.21)'>39</td><td style='background:rgba(34,211,187,0.54)'>103</td><td style='background:rgba(34,211,187,0.31)'>58</td><td style='background:rgba(34,211,187,0.41)'>77</td><td style='background:rgba(34,211,187,0.20)'>38</td><td style='background:rgba(34,211,187,0.37)'>71</td></tr><tr><th>购物</th><td style='background:rgba(34,211,187,0.28)'>54</td><td style='background:rgba(34,211,187,0.31)'>58</td><td style='background:rgba(34,211,187,0.55)'>104</td><td style='background:rgba(34,211,187,0.40)'>76</td><td style='background:rgba(34,211,187,0.24)'>46</td><td style='background:rgba(34,211,187,0.36)'>68</td></tr><tr><th>超市</th><td style='background:rgba(34,211,187,0.32)'>61</td><td style='background:rgba(34,211,187,0.41)'>77</td><td style='background:rgba(34,211,187,0.40)'>76</td><td style='background:rgba(34,211,187,0.81)'>153</td><td style='background:rgba(34,211,187,0.33)'>63</td><td style='background:rgba(34,211,187,0.57)'>108</td></tr><tr><th>转账</th><td style='background:rgba(34,211,187,0.15)'>29</td><td style='background:rgba(34,211,187,0.20)'>38</td><td style='background:rgba(34,211,187,0.24)'>46</td><td style='background:rgba(34,211,187,0.33)'>63</td><td style='background:rgba(34,211,187,0.42)'>79</td><td style='background:rgba(34,211,187,0.27)'>51</td></tr><tr><th>餐饮</th><td style='background:rgba(34,211,187,0.31)'>58</td><td style='background:rgba(34,211,187,0.37)'>71</td><td style='background:rgba(34,211,187,0.36)'>68</td><td style='background:rgba(34,211,187,0.57)'>108</td><td style='background:rgba(34,211,187,0.27)'>51</td><td style='background:rgba(34,211,187,0.74)'>140</td></tr></tbody></table></div><p>同一客户的类别共现人数，对角线为该类别客户数。</p></section><section><h2>强关联规则</h2><div class='scroll'><table><thead><tr><th>规则</th><th>支持度</th><th>置信度</th><th>提升度</th></tr></thead><tbody><tr><td>{娱乐,转账}→{购物}</td><td>10.05%</td><td>68.97%</td><td>1.32</td></tr><tr><td>{娱乐,缴费}→{购物}</td><td>13.07%</td><td>66.67%</td><td>1.28</td></tr><tr><td>{购物,餐饮}→{娱乐}</td><td>18.09%</td><td>52.94%</td><td>1.27</td></tr><tr><td>{娱乐}→{购物}</td><td>27.14%</td><td>65.06%</td><td>1.24</td></tr><tr><td>{购物}→{娱乐}</td><td>27.14%</td><td>51.92%</td><td>1.24</td></tr><tr><td>{购物,超市}→{娱乐}</td><td>19.10%</td><td>50.00%</td><td>1.20</td></tr><tr><td>{娱乐,超市}→{购物}</td><td>19.10%</td><td>62.30%</td><td>1.19</td></tr><tr><td>{娱乐,餐饮}→{购物}</td><td>18.09%</td><td>62.07%</td><td>1.19</td></tr><tr><td>{娱乐,转账}→{超市}</td><td>12.56%</td><td>86.21%</td><td>1.12</td></tr><tr><td>{转账}→{购物}</td><td>23.12%</td><td>58.23%</td><td>1.11</td></tr></tbody></table></div></section><section><h2>晚间交易观察</h2><p>19 时起 282 笔，占 26.60%；金额占 19.85%；笔均 1,355.34 元，全天 1,816.89 元。</p><div class='scroll'><table><thead><tr><th>时段</th><th>笔数</th><th>金额（元）</th><th>笔均（元）</th></tr></thead><tbody><tr><td>白天 07–18</td><td>763</td><td>1,117,337.35</td><td>1,464.40</td></tr><tr><td>晚间 19–23</td><td>282</td><td>382,204.68</td><td>1,355.34</td></tr><tr><td>凌晨 00–06</td><td>15</td><td>426,359.93</td><td>28,424.00</td></tr></tbody></table></div></section><section><h2>APP 小时分布</h2><div class='scroll'><table><thead><tr><th>小时</th><th>APP 笔数</th></tr></thead><tbody><tr><td>01:00</td><td>2</td></tr><tr><td>02:00</td><td>2</td></tr><tr><td>04:00</td><td>2</td></tr><tr><td>09:00</td><td>18</td></tr><tr><td>10:00</td><td>13</td></tr><tr><td>11:00</td><td>23</td></tr><tr><td>12:00</td><td>20</td></tr><tr><td>13:00</td><td>14</td></tr><tr><td>14:00</td><td>24</td></tr><tr><td>15:00</td><td>16</td></tr><tr><td>16:00</td><td>27</td></tr><tr><td>17:00</td><td>19</td></tr><tr><td>18:00</td><td>16</td></tr><tr><td>19:00</td><td>19</td></tr><tr><td>20:00</td><td>52</td></tr><tr><td>21:00</td><td>46</td></tr></tbody></table></div></section><section><h2>大额交易 TOP10</h2><div class='scroll'><table><thead><tr><th>交易</th><th>日期</th><th>小时</th><th>金额（元）</th><th>渠道</th><th>商户</th></tr></thead><tbody><tr><td>T0382</td><td>2026-02-21</td><td>02:00</td><td>43,690.22</td><td>网银</td><td>转账</td></tr><tr><td>T0804</td><td>2026-03-14</td><td>03:00</td><td>42,191.41</td><td>网银</td><td>转账</td></tr><tr><td>T0473</td><td>2026-03-22</td><td>01:00</td><td>38,813.13</td><td>APP</td><td>购物</td></tr><tr><td>T0007</td><td>2026-03-12</td><td>03:00</td><td>37,924.27</td><td>网银</td><td>转账</td></tr><tr><td>T0747</td><td>2026-05-05</td><td>03:00</td><td>35,442.30</td><td>网银</td><td>购物</td></tr><tr><td>T0272</td><td>2026-05-08</td><td>04:00</td><td>32,081.66</td><td>APP</td><td>购物</td></tr><tr><td>T0958</td><td>2026-06-14</td><td>02:00</td><td>29,145.72</td><td>APP</td><td>购物</td></tr><tr><td>T0726</td><td>2026-01-04</td><td>04:00</td><td>27,107.61</td><td>网银</td><td>转账</td></tr><tr><td>T0420</td><td>2026-02-11</td><td>01:00</td><td>24,521.68</td><td>网银</td><td>转账</td></tr><tr><td>T0042</td><td>2026-03-24</td><td>03:00</td><td>22,528.52</td><td>网银</td><td>购物</td></tr></tbody></table></div></section></div><footer>教学虚构数据 · 来源 dashboard_data.json 与两份 CSV 的公开字段 · 静态版</footer></main></body></html>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>零售银行经营与风控大屏</title>
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #0b1423;
+  color: #e9f1fb;
+  font: 15px/1.55 'Microsoft YaHei',system-ui,sans-serif;
+}
+main {
+  max-width: 1500px;
+  margin: auto;
+  padding: 28px;
+}
+header {
+  padding: 20px 0 24px;
+  border-bottom: 1px solid #31415a;
+}
+h1 {
+  font-size: clamp(25px,4vw,43px);
+  margin: 0;
+}
+h2 {
+  margin: 0 0 14px;
+  font-size: 19px;
+}
+h3 {
+  font-size: 14px;
+}
+p {
+  color: #adbed1;
+}
+a {
+  color: #61e3cb;
+}
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.grid,.kpis,.answers {
+  display: grid;
+  gap: 14px;
+  margin: 18px 0;
+}
+.grid,.answers {
+  grid-template-columns: repeat(2,minmax(0,1fr));
+}
+.kpis {
+  grid-template-columns: repeat(5,minmax(0,1fr));
+}
+section,.tile {
+  background: #132238;
+  border: 1px solid #293e58;
+  border-radius: 13px;
+  padding: 17px;
+  min-width: 0;
+}
+.tile strong {
+  display: block;
+  font-size: clamp(17px,2vw,28px);
+  color: #61e3cb;
+  font-variant-numeric: tabular-nums;
+}
+.tile span,.tile small {
+  color: #b4c4d7;
+}
+.bar,.month {
+  display: grid;
+  grid-template-columns: 76px 1fr 48px;
+  align-items: center;
+  gap: 8px;
+  margin: 9px 0;
+}
+.bar>div {
+  background: #223650;
+  border-radius: 5px;
+}
+.month {
+  grid-template-columns: 76px 1fr;
+}
+.bar i,.month i {
+  display: block;
+  background: #54d5bf;
+  color: #071c21;
+  border-radius: 4px;
+  height: 12px;
+}
+.month i {
+  height: auto;
+  font-style: normal;
+  padding-left: 7px;
+  white-space: nowrap;
+  margin: 3px 0;
+}
+.month i+i {
+  background: #e9b871;
+}
+.scroll {
+  overflow-x: auto;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  font-variant-numeric: tabular-nums;
+}
+td,th {
+  text-align: left;
+  padding: 7px;
+  border-bottom: 1px solid #2d425e;
+  white-space: nowrap;
+}
+th {
+  color: #bed1e6;
+}
+td:last-child,.metric {
+  color: #73e8d1;
+}
+.heat td {
+  color: #fff;
+  text-align: center;
+}
+.answers section p {
+  margin-bottom: 0;
+}
+.grid section:last-child {
+  grid-column: 1/-1;
+}
+footer {
+  border-top: 1px solid #31415a;
+  padding: 16px 0;
+  color: #adbed1;
+}
+@media (max-width: 760px) {
+  main {
+    padding: 14px;
+  }
+  .grid,.answers {
+    grid-template-columns: 1fr;
+  }
+  .kpis {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>零售银行经营与风控大屏</h1>
+  <p>教学模拟数据 · 2026H1</p>
+  <nav><a href="#overview">经营总览</a><a href="#business">业务五题</a><a href="#detail">分析图表</a></nav>
+</header>
+<div class="kpis" id="overview">
+<div class="tile"><span>客户总数</span><strong>200</strong><small>位</small></div>
+<div class="tile"><span>交易总笔数</span><strong>1,060</strong><small>笔</small></div>
+<div class="tile"><span>交易总额</span><strong>1,925,902</strong><small>元</small></div>
+<div class="tile"><span>笔均金额</span><strong>1,816.89</strong><small>元</small></div>
+<div class="tile"><span>余额池</span><strong>49,969,298</strong><small>元</small></div>
+</div>
+<h2 id="business">业务五题</h2>
+<div class="answers">
+<section>
+<h2>Q1 营销｜联名卡目标客群</h2>
+<p>同时有娱乐、购物和转账记录的客户有 20 人，优先考虑在昭通、大理试点。按客户去重后，昭通 6 人、大理 6 人、昆明 3 人、曲靖 2 人、红河 1 人、玉溪 1 人、未记录 1 人。</p>
+</section>
+<section>
+<h2>Q2 信贷｜风险等级与逾期</h2>
+<p>高风险客户共 30 人，22 人持有信贷（73.33%），30 人有逾期记录。其他风险等级中也有 38 人逾期，因此仅筛选高风险等级会漏掉部分逾期客户。</p>
+</section>
+<section>
+<h2>Q3 反欺诈｜夜间与大额交易</h2>
+<p>夜间 297 笔，笔均 2,722.44 元，高于白天的 1,464.40 元（763 笔）。金额前十的交易均发生在凌晨 01:00 至 04:59，其中网银 7 笔、APP 3 笔。</p>
+</section>
+<section>
+<h2>Q4 渠道｜APP 使用画像</h2>
+<p>APP 共 313 笔，占 29.53%，单小时峰值在 20:00–20:59（52 笔）。白天 07–18 时 190 笔、晚间 19–23 时 117 笔、凌晨 00–06 时 6 笔。按笔数排在前三的是超市 74 笔、购物 68 笔、娱乐 54 笔。</p>
+</section>
+<section>
+<h2>Q5 客群｜余额 20 万元及以上</h2>
+<p>117 位高余额客户中，59 人持有信贷（50.43%）。信贷组人均余额 352,830.21 元，非信贷组 358,115.50 元，信贷组低 5,285.29 元。两组规模接近，可结合信贷需求细分服务。</p>
+</section>
+</div>
+<h2 id="detail">分析图表</h2>
+<div class="grid">
+<section>
+<h2>月度交易趋势</h2>
+<p>青色为笔数，金色为金额（万元）。各系列按当月值占本系列峰值的比例绘制。</p>
+<div class="month"><span>2026-01</span><div><i style="width:96.3%">181 笔</i><i style="width:64.9%">29.56 万</i></div></div>
+<div class="month"><span>2026-02</span><div><i style="width:87.8%">165 笔</i><i style="width:63.2%">28.76 万</i></div></div>
+<div class="month"><span>2026-03</span><div><i style="width:100.0%">188 笔</i><i style="width:100.0%">45.51 万</i></div></div>
+<div class="month"><span>2026-04</span><div><i style="width:91.5%">172 笔</i><i style="width:58.7%">26.71 万</i></div></div>
+<div class="month"><span>2026-05</span><div><i style="width:94.7%">178 笔</i><i style="width:72.5%">33.01 万</i></div></div>
+<div class="month"><span>2026-06</span><div><i style="width:93.6%">176 笔</i><i style="width:63.8%">29.05 万</i></div></div>
+</section>
+<section>
+<h2>六城分布</h2>
+<div class="scroll"><table><thead><tr><th>城市</th><th>客户</th><th>交易笔数</th><th>人均余额（元）</th></tr></thead>
+<tbody><tr><td>大理</td><td>39</td><td>199</td><td>239,870.00</td></tr>
+<tr><td>昭通</td><td>32</td><td>189</td><td>276,855.00</td></tr>
+<tr><td>玉溪</td><td>32</td><td>173</td><td>272,736.00</td></tr>
+<tr><td>曲靖</td><td>32</td><td>166</td><td>257,862.00</td></tr>
+<tr><td>昆明</td><td>29</td><td>159</td><td>200,350.00</td></tr>
+<tr><td>红河</td><td>31</td><td>147</td><td>265,494.00</td></tr></tbody></table></div><p>另有 5 位客户未记录城市。</p>
+</section>
+<section>
+<h2>商户类别</h2>
+<div class="scroll"><table><thead><tr><th>类别</th><th>笔数</th><th>金额（元）</th></tr></thead>
+<tbody><tr><td>超市</td><td>301</td><td>444,727.24</td></tr>
+<tr><td>餐饮</td><td>229</td><td>331,110.04</td></tr>
+<tr><td>缴费</td><td>168</td><td>222,974.11</td></tr>
+<tr><td>购物</td><td>144</td><td>359,491.79</td></tr>
+<tr><td>娱乐</td><td>119</td><td>163,354.08</td></tr>
+<tr><td>转账</td><td>99</td><td>404,244.70</td></tr></tbody></table></div>
+</section>
+<section>
+<h2>渠道分布（笔）</h2>
+<div class="bar"><span>APP</span><div><i style="width:100.0%"></i></div><strong>313</strong></div>
+<div class="bar"><span>柜台</span><div><i style="width:84.3%"></i></div><strong>264</strong></div>
+<div class="bar"><span>网银</span><div><i style="width:80.8%"></i></div><strong>253</strong></div>
+<div class="bar"><span>ATM</span><div><i style="width:73.5%"></i></div><strong>230</strong></div>
+</section>
+<section>
+<h2>客群画像（人）</h2>
+<h3>年龄分布</h3><div class="bar"><span>≤25</span><div><i style="width:52.5%"></i></div><strong>31</strong></div>
+<div class="bar"><span>26-35</span><div><i style="width:66.1%"></i></div><strong>39</strong></div>
+<div class="bar"><span>36-45</span><div><i style="width:44.1%"></i></div><strong>26</strong></div>
+<div class="bar"><span>46-55</span><div><i style="width:62.7%"></i></div><strong>37</strong></div>
+<div class="bar"><span>56+</span><div><i style="width:100.0%"></i></div><strong>59</strong></div><p>8 位客户未计入年龄分档。</p><h3>余额分布</h3><div class="bar"><span>&lt;5万</span><div><i style="width:22.2%"></i></div><strong>26</strong></div>
+<div class="bar"><span>5-10万</span><div><i style="width:12.8%"></i></div><strong>15</strong></div>
+<div class="bar"><span>10-15万</span><div><i style="width:11.1%"></i></div><strong>13</strong></div>
+<div class="bar"><span>15-20万</span><div><i style="width:24.8%"></i></div><strong>29</strong></div>
+<div class="bar"><span>20万+</span><div><i style="width:100.0%"></i></div><strong>117</strong></div>
+</section>
+<section>
+<h2>风险画像</h2>
+<p class="metric">68 位逾期客户，占 34.00%</p><div class="scroll"><table><thead><tr><th>风险等级</th><th>客户数</th><th>逾期人数</th><th>组内逾期率</th></tr></thead>
+<tbody><tr><td>高</td><td>30</td><td>30</td><td>100.00%</td></tr>
+<tr><td>中</td><td>38</td><td>38</td><td>100.00%</td></tr>
+<tr><td>低</td><td>132</td><td>0</td><td>0.00%</td></tr></tbody></table></div>
+</section>
+<section>
+<h2>商户共现矩阵</h2>
+<div class="scroll"><table class="heat"><thead><tr><th>类别</th><th>娱乐</th><th>缴费</th><th>购物</th><th>超市</th><th>转账</th><th>餐饮</th></tr></thead><tbody><tr><th>娱乐</th><td style="background:rgba(34,211,187,0.43)">83</td><td style="background:rgba(34,211,187,0.20)">39</td><td style="background:rgba(34,211,187,0.28)">54</td><td style="background:rgba(34,211,187,0.32)">61</td><td style="background:rgba(34,211,187,0.15)">29</td><td style="background:rgba(34,211,187,0.30)">58</td></tr><tr><th>缴费</th><td style="background:rgba(34,211,187,0.20)">39</td><td style="background:rgba(34,211,187,0.54)">103</td><td style="background:rgba(34,211,187,0.30)">58</td><td style="background:rgba(34,211,187,0.40)">77</td><td style="background:rgba(34,211,187,0.20)">38</td><td style="background:rgba(34,211,187,0.37)">71</td></tr><tr><th>购物</th><td style="background:rgba(34,211,187,0.28)">54</td><td style="background:rgba(34,211,187,0.30)">58</td><td style="background:rgba(34,211,187,0.54)">104</td><td style="background:rgba(34,211,187,0.40)">76</td><td style="background:rgba(34,211,187,0.24)">46</td><td style="background:rgba(34,211,187,0.36)">68</td></tr><tr><th>超市</th><td style="background:rgba(34,211,187,0.32)">61</td><td style="background:rgba(34,211,187,0.40)">77</td><td style="background:rgba(34,211,187,0.40)">76</td><td style="background:rgba(34,211,187,0.80)">153</td><td style="background:rgba(34,211,187,0.33)">63</td><td style="background:rgba(34,211,187,0.56)">108</td></tr><tr><th>转账</th><td style="background:rgba(34,211,187,0.15)">29</td><td style="background:rgba(34,211,187,0.20)">38</td><td style="background:rgba(34,211,187,0.24)">46</td><td style="background:rgba(34,211,187,0.33)">63</td><td style="background:rgba(34,211,187,0.41)">79</td><td style="background:rgba(34,211,187,0.27)">51</td></tr><tr><th>餐饮</th><td style="background:rgba(34,211,187,0.30)">58</td><td style="background:rgba(34,211,187,0.37)">71</td><td style="background:rgba(34,211,187,0.36)">68</td><td style="background:rgba(34,211,187,0.56)">108</td><td style="background:rgba(34,211,187,0.27)">51</td><td style="background:rgba(34,211,187,0.73)">140</td></tr></tbody></table></div><p>每格为两类交易共同出现的客户数。对角线为该类别的客户数。</p>
+</section>
+<section>
+<h2>强关联规则</h2>
+<div class="scroll"><table><thead><tr><th>规则</th><th>支持度</th><th>置信度</th><th>提升度</th></tr></thead>
+<tbody><tr><td>{娱乐,转账}→{购物}</td><td>10.05%</td><td>68.97%</td><td>1.32</td></tr>
+<tr><td>{娱乐,缴费}→{购物}</td><td>13.07%</td><td>66.67%</td><td>1.28</td></tr>
+<tr><td>{购物,餐饮}→{娱乐}</td><td>18.09%</td><td>52.94%</td><td>1.27</td></tr>
+<tr><td>{娱乐}→{购物}</td><td>27.14%</td><td>65.06%</td><td>1.24</td></tr>
+<tr><td>{购物}→{娱乐}</td><td>27.14%</td><td>51.92%</td><td>1.24</td></tr>
+<tr><td>{购物,超市}→{娱乐}</td><td>19.10%</td><td>50.00%</td><td>1.20</td></tr>
+<tr><td>{娱乐,超市}→{购物}</td><td>19.10%</td><td>62.30%</td><td>1.19</td></tr>
+<tr><td>{娱乐,餐饮}→{购物}</td><td>18.09%</td><td>62.07%</td><td>1.19</td></tr>
+<tr><td>{娱乐,转账}→{超市}</td><td>12.56%</td><td>86.21%</td><td>1.12</td></tr>
+<tr><td>{转账}→{购物}</td><td>23.12%</td><td>58.23%</td><td>1.11</td></tr></tbody></table></div>
+</section>
+<section>
+<h2>晚间交易观察</h2>
+<p>19 时起 282 笔，占 26.60%，金额占 19.85%。晚间笔均 1,355.34 元，全天 1,816.89 元。</p><div class="scroll"><table><thead><tr><th>时段</th><th>笔数</th><th>金额（元）</th><th>笔均（元）</th></tr></thead>
+<tbody><tr><td>白天 07–18 时</td><td>763</td><td>1,117,337.35</td><td>1,464.40</td></tr>
+<tr><td>晚间 19–23 时</td><td>282</td><td>382,204.68</td><td>1,355.34</td></tr>
+<tr><td>凌晨 00–06 时</td><td>15</td><td>426,359.93</td><td>28,424.00</td></tr></tbody></table></div>
+</section>
+<section>
+<h2>APP 小时分布（笔）</h2>
+<div class="bar"><span>01:00</span><div><i style="width:3.8%"></i></div><strong>2</strong></div>
+<div class="bar"><span>02:00</span><div><i style="width:3.8%"></i></div><strong>2</strong></div>
+<div class="bar"><span>04:00</span><div><i style="width:3.8%"></i></div><strong>2</strong></div>
+<div class="bar"><span>09:00</span><div><i style="width:34.6%"></i></div><strong>18</strong></div>
+<div class="bar"><span>10:00</span><div><i style="width:25.0%"></i></div><strong>13</strong></div>
+<div class="bar"><span>11:00</span><div><i style="width:44.2%"></i></div><strong>23</strong></div>
+<div class="bar"><span>12:00</span><div><i style="width:38.5%"></i></div><strong>20</strong></div>
+<div class="bar"><span>13:00</span><div><i style="width:26.9%"></i></div><strong>14</strong></div>
+<div class="bar"><span>14:00</span><div><i style="width:46.2%"></i></div><strong>24</strong></div>
+<div class="bar"><span>15:00</span><div><i style="width:30.8%"></i></div><strong>16</strong></div>
+<div class="bar"><span>16:00</span><div><i style="width:51.9%"></i></div><strong>27</strong></div>
+<div class="bar"><span>17:00</span><div><i style="width:36.5%"></i></div><strong>19</strong></div>
+<div class="bar"><span>18:00</span><div><i style="width:30.8%"></i></div><strong>16</strong></div>
+<div class="bar"><span>19:00</span><div><i style="width:36.5%"></i></div><strong>19</strong></div>
+<div class="bar"><span>20:00</span><div><i style="width:100.0%"></i></div><strong>52</strong></div>
+<div class="bar"><span>21:00</span><div><i style="width:88.5%"></i></div><strong>46</strong></div>
+</section>
+<section>
+<h2>大额交易 TOP10</h2>
+<div class="scroll"><table><thead><tr><th>交易</th><th>日期</th><th>小时</th><th>金额（元）</th><th>渠道</th><th>商户</th></tr></thead>
+<tbody><tr><td>T0382</td><td>2026-02-21</td><td>02:00</td><td>43,690.22</td><td>网银</td><td>转账</td></tr>
+<tr><td>T0804</td><td>2026-03-14</td><td>03:00</td><td>42,191.41</td><td>网银</td><td>转账</td></tr>
+<tr><td>T0473</td><td>2026-03-22</td><td>01:00</td><td>38,813.13</td><td>APP</td><td>购物</td></tr>
+<tr><td>T0007</td><td>2026-03-12</td><td>03:00</td><td>37,924.27</td><td>网银</td><td>转账</td></tr>
+<tr><td>T0747</td><td>2026-05-05</td><td>03:00</td><td>35,442.30</td><td>网银</td><td>购物</td></tr>
+<tr><td>T0272</td><td>2026-05-08</td><td>04:00</td><td>32,081.66</td><td>APP</td><td>购物</td></tr>
+<tr><td>T0958</td><td>2026-06-14</td><td>02:00</td><td>29,145.72</td><td>APP</td><td>购物</td></tr>
+<tr><td>T0726</td><td>2026-01-04</td><td>04:00</td><td>27,107.61</td><td>网银</td><td>转账</td></tr>
+<tr><td>T0420</td><td>2026-02-11</td><td>01:00</td><td>24,521.68</td><td>网银</td><td>转账</td></tr>
+<tr><td>T0042</td><td>2026-03-24</td><td>03:00</td><td>22,528.52</td><td>网银</td><td>购物</td></tr></tbody></table></div>
+</section>
+</div>
+<footer>教学虚构数据 · 来源 dashboard_data.json 与两份 CSV 的公开字段 · 静态版</footer>
+</main>
+</body>
+</html>
